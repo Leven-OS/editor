@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+Name=Text Editor
+Name[cs]=Textový editor
+Comment=Write and edit plain text
+Comment[cs]=Psaní a úpravy textu
+Keywords=notepad;notes;write;
+Keywords[cs]=poznámky;psát;zápisník;
+Icon=accessories-text-editor
+Exec=leven-editor %U
+MimeType=text/plain;text/markdown;application/json;text/x-log;
+Categories=Qt;Utility;TextEditor;
+StartupNotify=true
