@@ -23,7 +23,7 @@ Item {
         Accessible.name: qsTr("Open texts")
         onCurrentIndexChanged: Qt.callLater(() => positionViewAtIndex(currentIndex, ListView.Contain))
         onWidthChanged: Qt.callLater(() => positionViewAtIndex(currentIndex, ListView.Contain))
-        moveDisplaced: Transition { NumberAnimation { property: "x"; duration: Tokens.durationSmall; easing.type: Easing.OutCubic } }
+        moveDisplaced: Transition { NumberAnimation { property: "x"; duration: Tokens.durationSmall; easing.type: Easing.BezierSpline; easing.bezierCurve: Tokens.moveCurve } }
         delegate: Item {
             id: spot
             required property int index
@@ -44,7 +44,7 @@ Item {
             PushButton {
                 id: body
                 x: stroke.active ? stroke.destination - spot.x : 0
-                Behavior on x { enabled: !stroke.active; NumberAnimation { duration: Tokens.durationSmall; easing.type: Easing.OutCubic } }
+                Behavior on x { enabled: !stroke.active; NumberAnimation { duration: Tokens.durationSmall; easing.type: Easing.BezierSpline; easing.bezierCurve: Tokens.moveCurve } }
                 width: parent.width - 2; height: parent.height
                 chosen: spot.chosenItem; quiet: true
                 backdrop: stroke.active ? Tokens.raised : "transparent"
