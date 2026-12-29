@@ -1,0 +1,2 @@
+# Opens and saves documents anywhere in the home folder and on drives
+--filesystem=host
