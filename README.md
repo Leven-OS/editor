@@ -2,6 +2,8 @@
 
 Plain text editor. Part of [Leven OS](https://github.com/Leven-OS).
 
+![Editor](docs/screenshot.png)
+
 ## What it does
 - Tabs, find and replace, go to line
 - Keeps unsaved text when closed, brings back closed tabs
